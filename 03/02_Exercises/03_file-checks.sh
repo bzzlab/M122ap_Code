@@ -4,7 +4,7 @@ Aufgabe: Dateien AWS EC2 Instanz überprüfen
 Ausgangslage
 Mit den entsprechenden Operatoren können über die Bash-Shell Dateien und Verzeichnisse
 überprüft werden. Lesen Sie zu diesem Zweck die wichtigsten
-File-Test-Operatoren im beigelegten PDF-Artikel (Quelle: https://tldp.org/LDP/abs/html/fto.html)
+File-Conditions-Operatoren (Quelle: https://devhints.io/bash)
 nach.
 
 Aufgabestellung
